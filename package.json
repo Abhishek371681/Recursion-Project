@@ -1,0 +1,22 @@
+{
+  "name": "recursion",
+  "version": "1.0.0",
+  "description": "A JavaScript project workspace for recursion practice.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "src/fibonacci.js",
+  "scripts": {
+    "start": "node src/fibonacci.js",
+    "lint": "eslint .",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.3.0",
+    "globals": "^17.6.0",
+    "prettier": "^3.8.3"
+  }
+}
